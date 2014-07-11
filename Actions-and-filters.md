@@ -20,8 +20,6 @@ Is also located in  `functions.php ` and enqueues TrendPress scripts used back-e
 
 This is also the place where you want to add your custom image sizes.
 
-###tp_add_editor_styles
-
 ###tp_set_image_sizes
 Updates the sizes of basic WordPress image sizes (thumbnail, medium and large).
 
