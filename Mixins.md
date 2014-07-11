@@ -10,9 +10,11 @@ Lets you animate elements with CSS animations. `@mixin animate-this($what: all, 
 + Time - Sets the speed of the animation in seconds. Default ‘0.5s’
 + Ease - Sets the easing of the animation. Default ‘ease-in-out’
 
+For example `@include animate-this(color, 0.75s, ease-in-out);
+
 ###Border-radius
 
-Sets the allround border-radius of an element with vendor pre-fixes. `@mixin border-radius ($radius)`
+Sets the allround border-radius of an element with vendor pre-fixes. `@mixin border-radius ($radius)`. For example `@include border-radius(5px);`
 
 + Radius - Specifies the border-radius size. Default: empty.
 
