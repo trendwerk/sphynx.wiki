@@ -3,4 +3,4 @@ TrendPress is a WordPress framework. There’s a parent theme (TrendPress) that 
 ##Downloads
 
 + [TrendPress](https://github.com/trendwerk/trendpress)
-+ [TrendPress](https://github.com/trendwerk/trendpress-child)
++ [TrendPress Child theme](https://github.com/trendwerk/trendpress-child)
