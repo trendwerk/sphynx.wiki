@@ -1,1 +1,1 @@
-Test
+TrendPress is build by Trendwerk. We're a Dutch WordPress website development agency. Check us out at [Trendwerk](www.trendwerk.nl)!
