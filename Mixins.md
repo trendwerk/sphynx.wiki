@@ -48,5 +48,30 @@ For example: `@include box-shadow(1px 1px 1px rgba(0,0,0,0.5);`
 Set a number of columns and a gap on any given element. First specify the number of columns, then specify the gap between them.
 
 + $number - Number of columns
++ $gap - Size of the gap between the columns
 
 For example `@include columns(3, 30px);`
+
+###Elipsis
+
+Truncates an element with an hidden overflow and an ellipsis. This mixin has no further options.
+
+###Font Awesome before/after
+
+These two mixins add an Font Awesome glyph before or after any given element.
+
++ $glyph - Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
+
+For example `@include font-awesome-before('\ f0fc');`
+
+Or `@include font-awesome-after('\ f0fc');`
+
+###Horizontal gradient
+
+Makes a nice horizontal gradient. 
+
++ $startColor - The start color
++ $endColor - The end color
+
+For example 
+
