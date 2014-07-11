@@ -1,6 +1,6 @@
 ##Mixins
 
-Note: all these mixing are located in `assets/less/mixins.less `
+Note: all these mixing are located in `assets/sass/inc/_mixins.scss`
 
 ###Animate this
 
