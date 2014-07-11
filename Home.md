@@ -5,6 +5,10 @@ TrendPress is a WordPress framework. There’s a parent theme (TrendPress) that 
 + [TrendPress](https://github.com/trendwerk/trendpress)
 + [TrendPress Child theme](https://github.com/trendwerk/trendpress-child)
 
+##Installation 
+
++ [Installation](https://github.com/trendwerk/trendpress/wiki/Installation)
+
 ##Further reading
 
 + [Actions and filters](https://github.com/trendwerk/trendpress/wiki/Actions-and-filters)
