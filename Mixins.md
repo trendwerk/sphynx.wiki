@@ -14,13 +14,22 @@ For example `@include animate-this(color, 0.75s, ease-in-out);
 
 ###Border-radius
 
-Sets the allround border-radius of an element with vendor pre-fixes. `@mixin border-radius ($radius)`. For example `@include border-radius(5px);`
+Sets the allround border-radius of an element with vendor pre-fixes. `@mixin border-radius ($radius)`.
 
 + Radius - Specifies the border-radius size. Default: empty.
+
+For example:
+
+`@include border-radius(5px);`
 
 ###Border-radiuses
 
 Sets the  border-radius of an element with vendor pre-fixes on all the corners from top right to top left. `@include border-radiuses(5px, 5px, 0, 5px);`.
+
++ $topright - Top right border-radius .Default: empty.
++ $bottomright - Bottom right border-radius .Default: empty.
++ $bottomleft - Bottom left border-radius. Default: empty.
++ $topleft - Top left border-radius. Default: empty.
 
 ###Border-box
 
