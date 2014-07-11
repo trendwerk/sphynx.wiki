@@ -6,9 +6,9 @@ Note: all these mixing are located in `assets/sass/inc/_mixins.scss`
 
 Lets you animate elements with CSS animations. `@mixin animate-this($what: all, $time: 0.5s, $ease: ease-in-out)` 
 
-+ What - Choose which properties you want to animate. Default: ‘All’
-+ Time - Sets the speed of the animation in seconds. Default ‘0.5s’
-+ Ease - Sets the easing of the animation. Default ‘ease-in-out’
++ $what - Choose which properties you want to animate. Default: ‘All’
++ $time - Sets the speed of the animation in seconds. Default ‘0.5s’
++ $ease - Sets the easing of the animation. Default ‘ease-in-out’
 
 For example `@include animate-this(color, 0.75s, ease-in-out);`
 
@@ -70,8 +70,35 @@ Or `@include font-awesome-after('\ f0fc');`
 
 Makes a nice horizontal gradient. 
 
-+ $startColor - The start color
-+ $endColor - The end color
++ $startColor - The start colour
++ $endColor - The end colour
 
-For example 
+For example `@include horizontal-gradient(#000, #333);`
 
+###Placeholder
+
+Sets the placeholder focus and blur colours.
+
++ $out - The blur color
++ $on - The focus color
+
+For example `@include placeholder(#999, #333);`
+
+###User select
+
+Turns off all user interactions with an element. This mixin has no further options.
+
+###Sprite
+
+Use this for creating sprites. 
+
++ $top - The `background-position` top number
++ $left - the `background-position` left number
+
+This mixin has an Media Query built in for retina devices. Use *assets/img/sprite-x2.png* for the retina ready image and then resize it to *500px x 500px* for a regular version.
+
+For example `@include sprite(0px, 20px);`
+
+###Vertical gradient*
+
+* See Horizontal gradient
