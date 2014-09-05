@@ -14,3 +14,4 @@ TrendPress is a WordPress framework. There’s a parent theme (TrendPress) that 
 + [Actions and filters](https://github.com/trendwerk/trendpress/wiki/Actions-and-filters)
 + [Function reference](https://github.com/trendwerk/trendpress/wiki/Function-reference)
 + [Mixins](https://github.com/trendwerk/trendpress/wiki/Mixins)
++ [Constants](https://github.com/trendwerk/trendpress/wiki/Constants)
