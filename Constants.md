@@ -14,10 +14,6 @@ Defines which environment we're in. This is defined in a special environment con
 
 The environment variable handles how e-mail is sent, if the website can be indexed or not and if placeholder images will be shown.
 
-`TP_NOINDEX`
-
-Use this to override `TP_ENV`. Whenever this is set to `true`, the website will not be indexed.
-
 `TP_DEV_MAIL`
 
 Contains the e-mail address to which e-mail will be sent in the _develop_ environment. In staging (_release_) environments, the e-mail will be sent to the e-mail address set in WordPress admin.
