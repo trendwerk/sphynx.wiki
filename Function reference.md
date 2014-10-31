@@ -1,3 +1,5 @@
+### Pagination
+
 ```
 tp_pagination( $args );
 ```
@@ -5,10 +7,14 @@ This function builds an pagination for archive pages.
 
 + **$args** Passes these arguments directly to [paginate_links](http://developer.wordpress.org/reference/functions/paginate_links/).
 
+### Debugging
+
 ```
 dbg( $var );
 ```
 Debugs a variable.
+
+### URL helper
 
 ```
 tp_maybe_add_http( $url );
