@@ -1,4 +1,0 @@
-1. Download and the [parent](https://github.com/trendwerk/trendpress) and [child](https://github.com/trendwerk/trendpress-child) theme and upload them to you WordPress installation.
-2. Change the name of the child theme to something that suits your needs. Then change the *style.css* file.
-3. TrendPress uses [Grunt](http://www.gruntjs.com) for compiling and such. Make sure you've got a working Grunt on your machine and follow the [Getting Started guide](http://gruntjs.com/getting-started). Also make sure you have [SASS installed](sass-lang.com/install) on your machine. 
-4. Open terminal, navigate to your child theme and type `sudo npm install` to install the Grunt dependencies. Follow this up with `grunt` and you're ready to go.
