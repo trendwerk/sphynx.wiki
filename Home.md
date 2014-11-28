@@ -1,4 +1,4 @@
-TrendPress is a light & simple WordPress starter theme. [Download TrendPress] or [view TrendPress on Github](https://github.com/trendwerk/trendpress).
+TrendPress is a light & simple WordPress starter theme. [Download TrendPress](https://github.com/trendwerk/trendpress/archive/master.zip) or [view TrendPress on Github](https://github.com/trendwerk/trendpress).
 
 ##Documentation
 
