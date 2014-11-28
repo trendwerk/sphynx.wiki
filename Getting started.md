@@ -10,6 +10,7 @@
 
 TrendPress uses [Sass] (http://sass-lang.com) as CSS preprocessor and [CoffeeScript] (http://coffeescript.org) as Javascript preprocessor. You'll need [Grunt](http://www.gruntjs.com) to compile the .sass and .coffee files into .css and .javascript files. Here is a quick starter guide on how to use Grunt:
 
-1. Make sure you've got a working Grunt on your machine and follow the [Getting Started guide](http://gruntjs.com/getting-started). 
-Also make sure you have [SASS installed](sass-lang.com/install) on your machine. 
-4. Open terminal, navigate to your child theme and type `sudo npm install` to install the Grunt dependencies. Follow this up with `grunt` and you're ready to go.
+1. You will need to have [Node.js](http://nodejs.org) and [Sass](sass-lang.com/install) running on your machine in order to start working with Sass and Grunt. Then follow the instructions in the Grunt [getting Started guide](http://gruntjs.com/getting-started) to install Grunt.
+2. Open terminal and navigate to the directory where you installed your theme once you installed Grunt.
+3. Type the command: `sudo npm install` to install the Grunt dependencies
+4. Follow this up with `grunt` and you're ready to start editing your .scss and .coffee files. Grunt wil automatically compile these files into .css and .js files.
