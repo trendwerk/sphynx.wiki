@@ -110,19 +110,21 @@ Sets the placeholder focus and blur colors.
 
 ### User select
 
-Turns off all user interactions with an element. This mixin has no further options.
+```
+@mixin user-select-none
+```
 
-###Sprite
+Turns off all user interactions with an element.
+
+### Sprite
+
+```
+@mixin sprite ( $top, $left )
+```
 
 Use this for creating sprites. 
 
-+ $top - The `background-position` top number
-+ $left - the `background-position` left number
-
 This mixin has an Media Query built in for retina devices. Use *assets/img/sprite-x2.png* for the retina ready image and then resize it to *500px x 500px* for a regular version.
 
-For example `@include sprite(0px, 20px);`
-
-###Vertical gradient*
-
-* See Horizontal gradient
++ **$top** - The `background-position` top number
++ **$left** - the `background-position` left number
