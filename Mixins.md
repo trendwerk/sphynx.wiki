@@ -72,18 +72,18 @@ Set a number of columns and a gap on any given element. First specify the number
 
 Truncates an element with an hidden overflow and an ellipsis.
 
-### Font Awesome (before)
-
-```
-@mixin font-awesome-before ( $glyph )
-```
-
-+ **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
-
 ### Font Awesome (after)
 
 ```
 @mixin font-awesome-after ( $glyph )
+```
+
++ **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
+
+### Font Awesome (before)
+
+```
+@mixin font-awesome-before ( $glyph )
 ```
 
 + **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
@@ -96,17 +96,6 @@ Truncates an element with an hidden overflow and an ellipsis.
 
 + **$startColor** The start colour
 + **$endColor** The end colour
-
-
-### Vertical gradient
-
-```
-@mixin vertical-gradient ( $startColor, $endColor )
-```
-
-+ **$startColor** The start colour
-+ **$endColor** The end colour
-
 
 ### Placeholder
 
@@ -131,3 +120,12 @@ This mixin has an Media Query built in for retina devices. Use *assets/img/sprit
 
 + **$top** The `background-position` top number
 + **$left** The `background-position` left number
+
+### Vertical gradient
+
+```
+@mixin vertical-gradient ( $startColor, $endColor )
+```
+
++ **$startColor** The start colour
++ **$endColor** The end colour
