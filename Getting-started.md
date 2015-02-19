@@ -1,4 +1,4 @@
-## Install TrendPress
+### Install TrendPress
 
 1. Download the latest version of TrendPress from [Github] (https://github.com/trendwerk/trendpress) or use this [direct download] (https://github.com/trendwerk/trendpress/archive/master.zip) link.
 2. Unzip the downloaded zip and move it to the themes folder of your WordPress installation (`wp-content/themes`).
@@ -6,7 +6,7 @@
 4. Login to your WordPress install and go to design > themes, and activate the theme you've just named.
 5. All done! You can now start editing the theme.
 
-## Using Sass, CoffeeScript and Grunt
+### Using Sass, CoffeeScript and Grunt
 
 TrendPress uses [Sass] (http://sass-lang.com) as CSS preprocessor and [CoffeeScript] (http://coffeescript.org) as Javascript preprocessor. You'll need [Grunt](http://www.gruntjs.com) to compile the `.sass` and `.coffee` files into `.css` and `.js` files. Here is a quick starter guide on how to use Grunt:
 
