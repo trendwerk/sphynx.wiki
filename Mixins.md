@@ -1,90 +1,114 @@
-##Mixins
+All these mixins are located in [`assets/sass/_mixins.scss`](https://github.com/trendwerk/trendpress/blob/master/assets/sass/_mixins.scss).
 
-Note: all these mixing are located in `assets/sass/inc/_mixins.scss`
+### Animations
 
-###Animate this
+```
+@mixin animate-this ( $what: all, $time: 0.5s, $ease: ease-in-out )
+```
 
-Lets you animate elements with CSS animations. `@mixin animate-this($what: all, $time: 0.5s, $ease: ease-in-out)` 
+Lets you animate elements with CSS animations. 
 
-+ $what - Choose which properties you want to animate. Default: ‘All’
-+ $time - Sets the speed of the animation in seconds. Default ‘0.5s’
-+ $ease - Sets the easing of the animation. Default ‘ease-in-out’
++ **$what** Choose which properties you want to animate. Default: ‘All’
++ **$time** Sets the speed of the animation in seconds. Default ‘0.5s’
++ **$ease** Sets the easing of the animation. Default ‘ease-in-out’
 
-For example `@include animate-this(color, 0.75s, ease-in-out);`
+### Border radius
 
-###Border-radius
+```
+@mixin border-radius ( $radius )
+```
 
-Sets the allround border-radius of an element with vendor pre-fixes. `@mixin border-radius ($radius)`.
+Sets the allround border-radius of an element with vendor pre-fixes.
 
-+ Radius - Specifies the border-radius size. Default: empty
++ **$radius** Specifies the border-radius size. Default: empty
 
-For example `@include border-radius(5px);`
+### Border radiuses
 
-###Border-radiuses
+```
+@include border-radiuses ( 5px, 5px, 0, 5px )
+```
 
-Sets the  border-radius of an element with vendor pre-fixes on all the corners from top right to top left. `@include border-radiuses(5px, 5px, 0, 5px);`.
+Sets the  border-radius of an element with vendor pre-fixes on all the corners from top right to top left. 
 
-+ $topright - Top right border-radius .Default: empty
-+ $bottomright - Bottom right border-radius .Default: empty
-+ $bottomleft - Bottom left border-radius. Default: empty
-+ $topleft - Top left border-radius. Default: empty
++ **$topright** Top right border-radius .Default: empty
++ **$bottomright** Bottom right border-radius .Default: empty
++ **$bottomleft** Bottom left border-radius. Default: empty
++ **$topleft** Top left border-radius. Default: empty
 
-For example `@include border-radiuses(5px, 0, 5px, 5px)`
+### Border box
 
-###Border-box
+```
+@mixin border-box
+```
 
-Add the CSS property `box-sizing: border-box` with vendor prefixes to an element of your choice. This mixin has no further options.
+Add the CSS property `box-sizing: border-box` with vendor prefixes to an element of your choice.
 
-###Box-shadow
+### Box shadow
 
-Adds an box shadow to a given element. `@mixin box-shadow($shadow)`. 
+```
+@mixin box-shadow ( $shadow )
+```
 
-+ $shadow - The shadow
+Adds an box shadow to a given element.
 
-For example: `@include box-shadow(1px 1px 1px rgba(0,0,0,0.5);`
++ **$shadow** The shadow
 
-###Columns
+### Columns
+
+```
+@mixin columns ( $number, $gap )
+```
 
 Set a number of columns and a gap on any given element. First specify the number of columns, then specify the gap between them.
 
-+ $number - Number of columns
-+ $gap - Size of the gap between the columns
++ **$number** Number of columns
++ **$gap** Size of the gap between the columns
 
-For example `@include columns(3, 30px);`
+### Elipsis
 
-###Elipsis
+```
+@mixin elipsis
+```
 
-Truncates an element with an hidden overflow and an ellipsis. This mixin has no further options.
+Truncates an element with an hidden overflow and an ellipsis.
 
-###Font Awesome before/after
+### Font Awesome (before)
 
-These two mixins add an Font Awesome glyph before or after any given element.
+```
+@mixin font-awesome-before ( $glyph )
+```
 
-+ $glyph - Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
++ **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
 
-For example `@include font-awesome-before('\ f0fc');`
+### Font Awesome (after)
 
-Or `@include font-awesome-after('\ f0fc');`
+```
+@mixin font-awesome-after ( $glyph )
+```
 
-###Horizontal gradient
++ **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
 
-Makes a nice horizontal gradient. 
+### Horizontal gradient
 
-+ $startColor - The start colour
-+ $endColor - The end colour
+```
+@mixin horizontal-gradient ( $startColor, $endColor )
+```
 
-For example `@include horizontal-gradient(#000, #333);`
++ **$startColor** The start colour
++ **$endColor** The end colour
 
-###Placeholder
+### Placeholder
 
-Sets the placeholder focus and blur colours.
+```
+@mixin placeholder ( $out, $on )
+```
 
-+ $out - The blur color
-+ $on - The focus color
+Sets the placeholder focus and blur colors.
 
-For example `@include placeholder(#999, #333);`
++ **$out** The blur color
++ **$on** The focus color
 
-###User select
+### User select
 
 Turns off all user interactions with an element. This mixin has no further options.
 
