@@ -119,14 +119,6 @@ Sets the placeholder focus and blur colors.
 + **$out** The blur color
 + **$on** The focus color
 
-### User select
-
-```
-@mixin user-select-none
-```
-
-Turns off all user interactions with an element.
-
 ### Sprite
 
 ```
