@@ -137,5 +137,5 @@ Use this for creating sprites.
 
 This mixin has an Media Query built in for retina devices. Use *assets/img/sprite-x2.png* for the retina ready image and then resize it to *500px x 500px* for a regular version.
 
-+ **$top** - The `background-position` top number
-+ **$left** - the `background-position` left number
++ **$top** The `background-position` top number
++ **$left** The `background-position` left number
