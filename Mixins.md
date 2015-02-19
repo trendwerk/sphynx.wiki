@@ -97,6 +97,17 @@ Truncates an element with an hidden overflow and an ellipsis.
 + **$startColor** The start colour
 + **$endColor** The end colour
 
+
+### Vertical gradient
+
+```
+@mixin vertical-gradient ( $startColor, $endColor )
+```
+
++ **$startColor** The start colour
++ **$endColor** The end colour
+
+
 ### Placeholder
 
 ```
