@@ -12,47 +12,6 @@ Lets you animate elements with CSS animations.
 + **$time** Sets the speed of the animation in seconds. Default ‘0.5s’
 + **$ease** Sets the easing of the animation. Default ‘ease-in-out’
 
-### Border radius
-
-```
-@mixin border-radius( $radius )
-```
-
-Sets the allround border-radius of an element with vendor pre-fixes.
-
-+ **$radius** Specifies the border-radius size. Default: empty
-
-### Border radiuses
-
-```
-@include border-radiuses ( 5px, 5px, 0, 5px )
-```
-
-Sets the  border-radius of an element with vendor pre-fixes on all the corners from top right to top left. 
-
-+ **$topright** Top right border-radius .Default: empty
-+ **$bottomright** Bottom right border-radius .Default: empty
-+ **$bottomleft** Bottom left border-radius. Default: empty
-+ **$topleft** Top left border-radius. Default: empty
-
-### Border box
-
-```
-@mixin border-box
-```
-
-Add the CSS property `box-sizing: border-box` with vendor prefixes to an element of your choice.
-
-### Box shadow
-
-```
-@mixin box-shadow( $shadow )
-```
-
-Adds an box shadow to a given element.
-
-+ **$shadow** The shadow
-
 ### Columns
 
 ```
@@ -64,14 +23,6 @@ Set a number of columns and a gap on any given element. First specify the number
 + **$number** Number of columns
 + **$gap** Size of the gap between the columns
 
-### Elipsis
-
-```
-@mixin elipsis
-```
-
-Truncates an element with an hidden overflow and an ellipsis.
-
 ### Font Awesome
 
 ```
@@ -80,7 +31,6 @@ Truncates an element with an hidden overflow and an ellipsis.
 
 + **$position** Defines if the icon should be placed before or after the element (options: 'before' or 'after')
 + **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
-
 
 ### Gradient
 
