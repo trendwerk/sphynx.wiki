@@ -72,21 +72,15 @@ Set a number of columns and a gap on any given element. First specify the number
 
 Truncates an element with an hidden overflow and an ellipsis.
 
-### Font Awesome (after)
+### Font Awesome
 
 ```
-@mixin font-awesome-after( $glyph )
+@mixin font-awesome( $glyph )
 ```
 
++ **$position** Defines if the icon should be placed before or after the element (options: 'before' or 'after')
 + **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
 
-### Font Awesome (before)
-
-```
-@mixin font-awesome-before( $glyph )
-```
-
-+ **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
 
 ### Gradient
 
@@ -94,7 +88,7 @@ Truncates an element with an hidden overflow and an ellipsis.
 @mixin gradient( $direction, $startColor, $endColor )
 ```
 
-+ **$direction** Gradient direction (horizontal or vertical)
++ **$direction** Gradient direction (options: 'horizontal' or 'vertical')
 + **$startColor** The start colour
 + **$endColor** The end colour
 
