@@ -3,7 +3,7 @@ All these mixins are located in [`assets/sass/_mixins.scss`](https://github.com/
 ### Animations
 
 ```
-@mixin animate-this ( $what: all, $time: 0.5s, $ease: ease-in-out )
+@mixin animate-this( $what: all, $time: 0.5s, $ease: ease-in-out )
 ```
 
 Lets you animate elements with CSS animations. 
@@ -15,7 +15,7 @@ Lets you animate elements with CSS animations.
 ### Border radius
 
 ```
-@mixin border-radius ( $radius )
+@mixin border-radius( $radius )
 ```
 
 Sets the allround border-radius of an element with vendor pre-fixes.
@@ -46,7 +46,7 @@ Add the CSS property `box-sizing: border-box` with vendor prefixes to an element
 ### Box shadow
 
 ```
-@mixin box-shadow ( $shadow )
+@mixin box-shadow( $shadow )
 ```
 
 Adds an box shadow to a given element.
@@ -56,7 +56,7 @@ Adds an box shadow to a given element.
 ### Columns
 
 ```
-@mixin columns ( $number, $gap )
+@mixin columns( $number, $gap )
 ```
 
 Set a number of columns and a gap on any given element. First specify the number of columns, then specify the gap between them.
@@ -75,7 +75,7 @@ Truncates an element with an hidden overflow and an ellipsis.
 ### Font Awesome (after)
 
 ```
-@mixin font-awesome-after ( $glyph )
+@mixin font-awesome-after( $glyph )
 ```
 
 + **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
@@ -83,24 +83,25 @@ Truncates an element with an hidden overflow and an ellipsis.
 ### Font Awesome (before)
 
 ```
-@mixin font-awesome-before ( $glyph )
+@mixin font-awesome-before( $glyph )
 ```
 
 + **$glyph** Sets the correct icon glyph in unicode. See http://fontawesome.io/icons/ for an overview.
 
-### Horizontal gradient
+### Gradient
 
 ```
-@mixin horizontal-gradient ( $startColor, $endColor )
+@mixin gradient( $direction, $startColor, $endColor )
 ```
 
++ **$direction** Gradient direction (horizontal or vertical)
 + **$startColor** The start colour
 + **$endColor** The end colour
 
 ### Placeholder
 
 ```
-@mixin placeholder ( $out, $on )
+@mixin placeholder( $out, $on )
 ```
 
 Sets the placeholder focus and blur colors.
@@ -111,7 +112,7 @@ Sets the placeholder focus and blur colors.
 ### Sprite
 
 ```
-@mixin sprite ( $top, $left )
+@mixin sprite( $top, $left )
 ```
 
 Use this for creating sprites. 
@@ -120,12 +121,3 @@ This mixin has an Media Query built in for retina devices. Use *assets/img/sprit
 
 + **$top** The `background-position` top number
 + **$left** The `background-position` left number
-
-### Vertical gradient
-
-```
-@mixin vertical-gradient ( $startColor, $endColor )
-```
-
-+ **$startColor** The start colour
-+ **$endColor** The end colour
