@@ -12,7 +12,7 @@ TrendPress uses the following development tools and preprocessors to make our li
 
 To use Gulp, just use terminal to navigate to your theme root folder and type `gulp`. The first time you use Gulp on your project you should type the command `npm install` first.
  
-**Node Package Manger** - TrendPress uses Node Package manager to manage Node.js dependencies for Gulp. More info: https://www.npmjs.com/
+**Node Package Manager** - TrendPress uses Node Package manager to manage Node.js dependencies for Gulp. More info: https://www.npmjs.com/
 
 **Composer** - TrendPress uses Composer to manage PHP dependencies. More info: https://getcomposer.org/
 
