@@ -14,8 +14,6 @@ To use Gulp, just use terminal to navigate to your theme root folder and type `g
  
 **Node Package Manager** - TrendPress uses Node Package manager to manage Node.js dependencies for Gulp. More info: https://www.npmjs.com/
 
-**Composer** - TrendPress uses Composer to manage PHP dependencies. More info: https://getcomposer.org/
-
 ### Future improvements
 
 **Bower** - We are [planning](https://github.com/trendwerk/trendpress/issues/313) to use Bower to manage our front-end dependencies. More info: http://bower.io/
