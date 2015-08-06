@@ -4,7 +4,7 @@ TrendPress uses the following development tools and preprocessors to make our li
 
 **Sass** - We use Sass as a CSS preprocessor. More info: http://sass-lang.com/
 
-**CoffeeScript** - We use Sass as a JavaScript preprocessor. More info: http://sass-lang.com/
+**CoffeeScript** - We use CoffeeScript as a JavaScript preprocessor. More info: http://sass-lang.com/
 
 ### Development tools
 
