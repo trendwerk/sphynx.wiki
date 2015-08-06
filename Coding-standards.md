@@ -1,6 +1,6 @@
 TrendPress complies to the following coding standards to make the code consistant and more readable. We strongly recommend you to follow these coding standards as well when you use TrendPress as a starter theme.
 
-**PHP** - PSR 2 (see: http://www.php-fig.org/psr/psr-2/)
+**PHP** - PSR-2 (see: http://www.php-fig.org/psr/psr-2/)
 
 **HTML** - Codeguide (http://codeguide.co/#html)
 
