@@ -12,6 +12,6 @@ TrendPress complies to the following coding standards to make the code consistan
 
 **CoffeScript** - ?? (see: https://github.com/trendwerk/trendpress/issues/469)
 
-## Linting
+### Linting
 
 When you use Grunt it wil automatically Grunt automatically lint the code to see if it complies to the mentioned coding standards. Sass or CofeeScript will not compile if it doesn't comply to the coding standards.
