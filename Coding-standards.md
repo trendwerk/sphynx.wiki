@@ -8,7 +8,7 @@ TrendPress complies to the following coding standards to make the code consistan
 
 **Sass** - Sass Guidlines (see: http://sass-guidelin.es/)
 
-**CoffeeScript** - ?? (see: https://github.com/trendwerk/trendpress/issues/469)
+**CoffeeScript** - ? (see: https://github.com/trendwerk/trendpress/issues/469)
 
 ### Linting
 
