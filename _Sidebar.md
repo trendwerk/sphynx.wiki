@@ -1,1 +1,1 @@
-TrendPress is built by Trendwerk. We're a Dutch WordPress webdevelopment agency. Check us out at [Trendwerk](http://www.trendwerk.nl)!
+TrendPress is built by Trendwerk. We're a Dutch WordPress webdevelopment agency. Check us out at [Trendwerk](http://trendwerk.nl)!
