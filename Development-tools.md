@@ -4,7 +4,9 @@ TrendPress uses the following development tools and preprocessors to make our li
 
 **Sass** - We use Sass as a CSS preprocessor. More info: http://sass-lang.com/
 
-**CoffeeScript** - We use CoffeeScript as a JavaScript preprocessor. More info: http://coffeescript.org/
+### Transpilers
+
+**Babel** Used to transpile ES2015 to ES5 JavaScript so all browsers get it. See https://babeljs.io/
 
 ### Development tools
 
@@ -12,6 +14,6 @@ TrendPress uses the following development tools and preprocessors to make our li
 
 To use Gulp, just use terminal to navigate to your theme root folder and type `gulp`. The first time you use Gulp on your project you should use the `npm install` command first.
  
-**Node Package Manager** - TrendPress uses Node Package manager to manage Node.js dependencies for Gulp. More info: https://www.npmjs.com/
+**NPM** - TrendPress uses Node Package manager to manage Node.js dependencies for Gulp. More info: https://www.npmjs.com/
 
 **Bower** - Bower is used to manage front-end dependencies. More info: http://bower.io/
