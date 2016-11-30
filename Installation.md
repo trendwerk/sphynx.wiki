@@ -1,10 +1,10 @@
-If you're using Composer (and you should), you can start your project based on TrendPress with the command below.
+If you're using Composer (and you should), you can start your project based on Sphynx with the command below.
 ```sh
-composer create-project trendwerk/trendpress <folder>
+composer create-project trendwerk/sphynx <folder>
 ```
 
 ### Customizing
-TrendPress is built to be customized. Run `npm install` and start building!
+Sphynx is built to be customized. Run `npm install` and start building!
 
 ### Timber
-TrendPress heavily relies on the [Timber](http://upstatement.com/timber/) plugin by Upstatement for using Twig as a template engine.
+Sphynx heavily relies on the [Timber](http://upstatement.com/timber/) plugin by Upstatement for using Twig as a template engine.
