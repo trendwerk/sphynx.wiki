@@ -1,4 +1,4 @@
-TrendPress complies to the following coding standards to make the code consistant and more readable. We strongly recommend you to follow these coding standards as well when you use TrendPress as a starter theme.
+Sphynx complies to the following coding standards to make the code consistant and more readable. We strongly recommend you to follow these coding standards as well when you use Sphynx as a starter theme.
 
 **PHP** - PSR-2 (see: http://www.php-fig.org/psr/psr-2/)
 
@@ -10,4 +10,4 @@ TrendPress complies to the following coding standards to make the code consistan
 
 ### Linting
 
-When you use [Gulp](https://github.com/trendwerk/trendpress/wiki/Development-tools) it wil automatically lint the code to see if it complies to the mentioned coding standards. Sass or CoffeeScript will not compile if it doesn't comply to the coding standards.
+When you use [Gulp](https://github.com/trendwerk/sphynx/wiki/Development-tools) it wil automatically lint the code to see if it complies to the mentioned coding standards. Sass or CoffeeScript will not compile if it doesn't comply to the coding standards.
